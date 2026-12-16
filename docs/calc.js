@@ -30,7 +30,7 @@
     vm: 12, fkhz: 100, duty: 50, tecR: 2.0, tecImax: 4.2,
     l: 10, c: 22, esr: 0,
     rds: 5.8, qg: 27, qgd: 2.8, vsd: 0.8, thetaFet: 50,
-    current: 5, idrive: 62, bridges: 4, freewheel: "passive", ambient: 25,
+    current: 5, idrive: 62, bridges: 8, freewheel: "passive", ambient: 25,
   };
 
   function compute(p) {

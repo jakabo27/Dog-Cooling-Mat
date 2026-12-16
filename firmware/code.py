@@ -202,7 +202,7 @@ gateDrivers.initialize_drv(DRVB_CS, DRVA_nSLEEP, DRVB_nSLEEP, spi)
 # --- Configuration Options ---
 # Set to True to only power IN1, IN3, and IN4 (Channels 1, 2, 7, 8, plus 5 and 6 if connected)
 # Set to False to power all modules
-HALF_POWER_MODE = True
+HALF_POWER_MODE = False
 
 lastTemperatureUpdate = 0
 breezeLastChangedTime = 0

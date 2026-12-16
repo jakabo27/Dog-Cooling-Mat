@@ -27,7 +27,7 @@ A Raspberry Pi Pico 2 W running CircuitPython drives a custom PCB:
 
 With the TECs off, the fans keep running until the average plate temperature is 60 °F or lower.
 
-`HALF_POWER_MODE` in `firmware/code.py` (on by default) powers only part of the TEC channels.
+All TEC channels are driven. Set `HALF_POWER_MODE = True` in `firmware/code.py` to power only part of them.
 
 ## The PCB
 
@@ -65,7 +65,7 @@ FET temperature and gate driver load for a given FET, PWM frequency and filter.
 | --- | --- |
 | `firmware/` | CircuitPython code and the libraries it uses |
 | `hardware/` | Altium Designer schematics and PCB |
-| `mechanical/` | Wood frame cut list and drawings |
+| `mechanical/` | Wood frame cut list and drawings, and [3D models](mechanical/3d) (STEP and Fusion) |
 | `docs/` | Web calculator, design spreadsheet (LC filter, FET selection, gate drive) and images |
 
 ![Wood frame](docs/images/cad-frame.png)
