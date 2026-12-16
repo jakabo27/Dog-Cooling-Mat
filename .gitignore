@@ -1,0 +1,15 @@
+# CircuitPython drive and editor files
+boot_out.txt
+settings.toml
+.vscode/
+.Trash*
+.fseventsd/
+.metadata_never_index
+__pycache__/
+
+# Altium generated files
+History/
+__Previews/
+Project Outputs*/
+*.IntLib
+*.OutJob
