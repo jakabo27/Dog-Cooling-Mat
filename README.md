@@ -31,9 +31,18 @@ With the TECs off, the fans keep running until the average plate temperature is 
 
 ## The PCB
 
-| Assembled board | 3D view | Layout |
-| --- | --- | --- |
-| ![Assembled control board](docs/images/bare-board.jpg) | ![PCB 3D view](docs/images/pcb-3d.png) | ![PCB layout](docs/images/pcb-layout.png) |
+I assembled the board by hand with tweezers and a hot plate.
+
+<table>
+  <tr><th>Assembled board</th><th>3D view</th><th>Layout</th></tr>
+  <tr>
+    <td width="33%"><img src="docs/images/bare-board.jpg" alt="Assembled control board" width="100%"></td>
+    <td width="33%"><img src="docs/images/pcb-3d.png" alt="PCB 3D view" width="100%"></td>
+    <td width="33%"><img src="docs/images/pcb-layout.png" alt="PCB layout" width="100%"></td>
+  </tr>
+</table>
+
+The built board uses CSD17577Q5A FETs (the schematic symbols still list CSD17570Q5B).
 
 ![CAD view of the blower and duct](docs/images/cad-blower-duct.png)
 
@@ -45,6 +54,11 @@ Taken with a TopDON thermal camera during development (14 November 2025).
 | --- | --- |
 | ![Thermal capture of the cold side](docs/images/thermal-plate.jpg) | ![Thermal capture of the control board](docs/images/thermal-control-board.jpg) |
 
+## Design calculator
+
+**[Open the TEC drive calculator](https://jakabo27.github.io/Dog-Cooling-Mat/)** to see output filter ripple,
+FET temperature and gate driver load for a given FET, PWM frequency and filter.
+
 ## Repository layout
 
 | Folder | Contents |
@@ -52,7 +66,7 @@ Taken with a TopDON thermal camera during development (14 November 2025).
 | `firmware/` | CircuitPython code and the libraries it uses |
 | `hardware/` | Altium Designer schematics and PCB |
 | `mechanical/` | Wood frame cut list and drawings |
-| `docs/` | Design calculations (LC filter, FET selection, gate drive) and images |
+| `docs/` | Web calculator, design spreadsheet (LC filter, FET selection, gate drive) and images |
 
 ![Wood frame](docs/images/cad-frame.png)
 
